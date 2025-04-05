@@ -70,3 +70,12 @@ END
 
 DELIMITER ;
 
+-- Insert enough records to trigger salary update
+INSERT INTO WORKS_ON (essn, pno, phours) VALUES 
+('12332121', 1, 15),
+('12332121', 2, 20);
+
+INSERT INTO WORKS_ON (essn, pno, phours) VALUES 
+('12332121', 3, 18);  -- This one should push total over 50 and trigger the salary update
+
+
