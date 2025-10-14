@@ -44,7 +44,7 @@ function main() {
 
   // a square
   var vertices = new Float32Array([-0.9, 0.9, 0.9, 0.9, 0.9, -0.9, -0.9, -0.9]);
-  var n = initVertextBuffers(gl, vertices, a_Position);
+  var n = initVertexBuffers(gl, vertices, a_Position);
 
   gl.clearColor(0.0, 0.0, 0.0, 1.0);
   gl.clear(gl.COLOR_BUFFER_BIT);
@@ -82,7 +82,7 @@ function main() {
 }
 
 // Create and fill a vertex buffer
-function initVertextBuffers(gl, points, a_Position) {
+function initVertexBuffers(gl, points, a_Position) {
   var vertexBuffer = gl.createBuffer();
   if (!vertexBuffer) return -1;
   gl.bindBuffer(gl.ARRAY_BUFFER, vertexBuffer);
