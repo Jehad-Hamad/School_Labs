@@ -164,7 +164,15 @@ function main() {
     drawSheet(gl, floor, [0, -1, 0], [10, 1, 10], [90, 1, 0, 0], [0, 0, 1, 0]);
 
     // Draw cube
-    drawCube(gl, redCube, [-3, 0, 0], [1, 1, 1], [0, 0, 1, 0], [0, 1, 0, 0]);
+    drawCube(
+      gl,
+      redCube,
+      [-3, 0, 0],
+      [1, 1, 1],
+      [0, 0, 1, 0],
+      [0, 1, 0, 0],
+      [0, 0, 0, 1]
+    );
 
     // Draw sphere
     drawSphere(
@@ -173,7 +181,8 @@ function main() {
       [0, 0, 0],
       [1, 1, 1],
       [0, 0, 1, 0],
-      [0, 1, 0, 0]
+      [0, 1, 0, 0],
+      [0, 0, 0, 1]
     );
 
     // Draw pyramid
@@ -183,7 +192,8 @@ function main() {
       [3, 0, 0],
       [1.5, 1.5, 1.5],
       [0, 0, 1, 0],
-      [0, 1, 0, 0]
+      [0, 1, 0, 0],
+      [0, 0, 0, 1]
     );
 
     requestAnimationFrame(render);
@@ -234,7 +244,7 @@ function main() {
       eyeY -= 1.0;
     }
 
-    console.log(eyeX, eyeY, eyeZ)
+    console.log(eyeX, eyeY, eyeZ);
     // Update look at
     atX = eyeX + Math.cos(horizontalAngle);
     atZ = eyeZ + Math.sin(horizontalAngle);
